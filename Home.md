@@ -207,13 +207,13 @@ A: SSL certificates are available for free from https://www.sslforfree.com.
    service to help make it sustainable.
 
 Q: Why not integrate directly with GoCardless rather than as a client of
-   Seamless CMS?
+   Seamless-CMS?
 
 A: It is perfectly possible to do this and GoCardless provide very good
    instructions for using their API. However, as a partner of GoCardless, 
    Seamless CMS generates an income of 10% of GoCardless' fees 
    (0.1% of each transaction). It is intended that by building up this 
-   business, Seamless-CMS will generate a modest income stream, which helps to ensure that the module
+   business, we will generate a modest income stream, which helps to ensure that the module
    is properly maintained, and that we able to respond efficiently to security
    threats, issues, and feature requests. So please help spread the word!
 
