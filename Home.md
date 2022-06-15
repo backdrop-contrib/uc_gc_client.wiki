@@ -27,6 +27,21 @@ debit mandate at any time with the API. This allows you to charge
 your end customers ad-hoc amounts.
 
 
+MODULE FEATURES
+---------------
+* Instant Payment checkouts using open banking protocol
+* Subscriptions for automatic recurring payments
+* One-off payments for client-side ad-hoc payment creation
+* Fully configurable pre-defined recurrence rules on a per product basis
+* A pre-defined product attribute to allow customers to choose their own recurrence preferences
+* Client-side scheduling for recurring One-off payments
+* No libraries - easy installation
+* Available in an expanding range of currencies and countries - even if your store only uses one currency
+* Tools for managing subscriptions and one-off payments within existing orders / mandates
+* A range of hooks to allow other modules to alter or react to events, such as mandate or payment creation
+* GoCardless webhooks providing complete integration with site and customer mandates
+
+
 REQUIREMENTS
 ------------
 
@@ -117,6 +132,11 @@ CONFIGURATION
 
 INTERNATIONAL PAYMENTS
 ----------------------
+GoCardless is an expanding [international payment system](https://gocardless.com/international-payments), and is currently available in 8 currencies and 30+ countries. Currencies supported are GBP, EUR, USD, SEK, AUD, NZD, DKK and CAD.
+
+According to GoCardless their international payment system is [75% cheaper](https://gocardless.com/blog/how-much-do-international-payments-really-cost) than Paypal, and is also considerable cheaper than Stripe.
+
+The module allows you to collect payments in multiple currencies even if your store only uses a single currency.
 
 You can use GoCardless to create payments in a growing number of currencies.
 To use international payments, you must contact help@gocardless.com and 
