@@ -2,12 +2,12 @@ CONTENTS
 --------
    
  * Introduction
- * Issues
  * Requirements
  * Product payment types
  * International payments
  * Installation
  * Configuration
+ * Issues
  * FAQ
  * Credits
  * License
@@ -41,10 +41,6 @@ One-off Payments allow you, the end user, to trigger a payment against a
 debit mandate at any time with the API. This allows you to charge 
 your end customers ad-hoc amounts.
 
-Issues
-------
-
-Bugs and feature requests should be reported in the project's [Issue Queue](https://github.com/backdrop-contrib/uc_gc_client/issues).
 
 REQUIREMENTS
 ------------
@@ -179,6 +175,9 @@ at admin >> store >> settings >> payment.)
 
 ISSUES
 ------
+Bugs and feature requests should be reported in the project's [Issue Queue](https://github.com/backdrop-contrib/uc_gc_client/issues).
+
+Other known issues:
 
 1. Connecting with GoCardless: There is a known issue with the cURL HTTP
    Request module, that causes authentication to fail when this module
