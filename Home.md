@@ -1,19 +1,3 @@
-CONTENTS
---------
-   
- * Introduction
- * Requirements
- * Product payment types
- * Installation
- * Differences from Drupal 7
- * Configuration
- * International payments
- * Issues
- * FAQ
- * Credits
- * License
-
-
 INTRODUCTION
 ------------
 
