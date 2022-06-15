@@ -4,9 +4,10 @@ CONTENTS
  * Introduction
  * Requirements
  * Product payment types
- * International payments
  * Installation
+ * Differences from Drupal 7
  * Configuration
+ * International payments
  * Issues
  * FAQ
  * Credits
@@ -88,6 +89,13 @@ INSTALLATION
  * Install as you would normally install a contributed Drupal module. Visit:
    https://drupal.org/documentation/install/modules-themes/modules-7
    for further information.
+
+
+Differences from Drupal 7
+-------------------------
+
+- The module is basically the same as the Drupal 7.x.2.x version except for
+  some minor code improvements.
 
 
 CONFIGURATION
