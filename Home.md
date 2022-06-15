@@ -84,21 +84,21 @@ INSTALLATION
 CONFIGURATION
 -------------
 
- * Install and enable the Ubercart payment service in the normal way from
-   the payment method settings page at:
-   admin >> store >> configuration >> payment methods >> GoCardless. 
+ * Visit the payment method configuration page under Administration > Store > Configuration >
+   Payment methods > GoCardless (/admin/store/settings/payment/method/gc_client)
+   and enter the required information.
 
  * Before you can use your site with GoCardless you need to 'Connect' as a 
-   client of Seamless CMS. Do this from the payment method setting page.
+   client of Seamless-CMS. Do this from the payment method configuration page.
    Click 'Connect SANDBOX' and you will be taken through the GoCardless 
    "OAuth Flow". Upon return to the site you should be connected.
    You will be provided with a 30 byte Webhook Secret which you must set
    in your GoCardless account. You also need to go through the GoCardless
    'onboarding' process in order to verify your account and receive any
-   payouts that you have generated.
+   payouts that you have generated. (You do not need to 'onboard' with a sandbox account.)
    
- * Ensure that the Payment method pane is enabled at
-   admin >> store >> settings >> checkout 
+ * Ensure that the Payment method pane is enabled at Administration > Store > Configuration >
+   Payment methods (/admin/store/settings/payment/method)
 
  * Additional settings are provided for each specific Ubercart product. These 
    are configured by clicking the GoCardless Settings vertical tab, at the
@@ -129,18 +129,18 @@ which will enable you to collect payments in the whole range of GoCardless
 currencies if you want.
 
 Having done this, check "Create payments in foreign currencies" on the
-GoCardless payment method settings page. 
+GoCardless payment method configuration page. 
 
 After enabling foreign currencies, tell Ubercart which countries GoCardless
-can use at: admin >> store >> configuration >> countries >> gocardless.
+can use at: Administration > Store > Configuration > Countries > GoCardless (/admin/store/settings/countries/gc_client).
 You should only enable countries here that use a currency that is enabled
 for your GoCardless account (via FX payments or otherwise).
 
 When checking out via GoCardless, the countries that are available for the 
-billing and delivery addresses will be filterd to only include those selected
+billing and delivery addresses will be filtered to only include those selected
 above. After redirection to GoCardless the customer is required to provide 
 details of a bank that is located in the specified country, and if a debit
-mandate is created it will use the relevant "scheme" (i.e. Bacs, Sepa, etc.). 
+mandate is created it will use the relevant "scheme" (i.e. BACS, SEPA, etc.). 
 
 If the customer is paying with a foreign currency, then the module will obtain
 the latest up to date, real exchange rates from the GoCardless API, and 
@@ -149,19 +149,19 @@ French bank account purchases a £10 product from a British store and pays €12
 after the price has been adjusted using the latest real exchange rates.
 
 If you are using other payment methods in addition to GoCardless, you must 
-enable and configure the uc_ajax module, to ensure that the correct countries 
+enable and configure the Ubercart Ajax Administration module, to ensure that the correct countries 
 are listed in the Delivery and Billing panes at checkout.
 
-After enabling uc_ajax go to admin >> store >> settings >> checkout >> ajax:
+After enabling uc_ajax go to Administration > Store > Configuration > Checkout > Ajax (/admin/store/settings/checkout/ajax)
 
   1. Add 'Payment method' as a Triggering form element 
   2. Select Delivery information and Billing information as Panes to update
   3. Submit 
 
-You must also make sure that GC isn't the default payment method, because it
+You must also make sure that GoCardless isn't the default payment method, because it
 needs to be actively selected in checkout in order to filter the correct 
 countries. (The default payment method is the first enabled method in the list
-at admin >> store >> settings >> payment.)
+at Administration > Store > Configuration > Payment methods.)
 
 
 ISSUES
