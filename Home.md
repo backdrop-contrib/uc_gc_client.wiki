@@ -49,8 +49,8 @@ REQUIREMENTS
 
  * This module requires that the following modules are also enabled:
 
- - Ubercart Payment (https://backdropcms.org/project/ubercart)
- - Ubercart Product Attibutes (https://backdropcms.org/project/ubercart)
+ - [Ubercart Payment] (https://backdropcms.org/project/ubercart)
+ - [Ubercart Product Attibutes] (https://backdropcms.org/project/ubercart)
 
 
 PRODUCT PAYMENT TYPES
