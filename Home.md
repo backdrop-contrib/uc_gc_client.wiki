@@ -1,5 +1,5 @@
 CONTENTS
----------------------
+--------
    
  * Introduction
  * Requirements
