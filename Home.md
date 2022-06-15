@@ -91,7 +91,7 @@ INSTALLATION
    for further information.
 
 
-Differences from Drupal 7
+DIFFERENCES FROM DRUPAL 7
 -------------------------
 
 - The module is basically the same as the Drupal 7.x.2.x version except for
