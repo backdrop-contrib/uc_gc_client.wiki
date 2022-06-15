@@ -11,9 +11,7 @@ The **big** advantage with GoCardless is that it is generally [cheaper](https://
 
 Each product in your store is individually configured to use either Instant payments, or one of the two recurring payment types: "One-off" payments, or Subscription payments.
 
-Instant payments are single payments created upon checkout by GoCardless using open banking protocol and do not require a debit mandate. Open banking does not use credit/debit cards but the experience is similar to credit card services in that the customer is required to provide their bank details, and to verify the bank account.
-
-Instant Payments are a newly introduced feature from GoCardless, and are only available with the 7.x-2.x branch of the module. Also they are currently only available to customers with British or German bank accounts.
+Instant payments are single payments created upon checkout by GoCardless using open banking protocol and do not require a debit mandate. Open banking does not use credit/debit cards but the experience is similar to credit card services in that the customer is required to provide their bank details, and to verify the bank account. Instant Payments are a newly introduced feature from GoCardless, and are currently only available to customers with British or German bank accounts.
 
 Subscription and One-off payments both require a direct debit mandate, which is created by GoCardless upon checkout.
 
@@ -23,7 +21,7 @@ One-off payments are created when your website instructs GoCardless to do so, an
 
 The main disadvantage with debit payments compared with Instant payments, is that it takes several days for them to complete, following an instruction from GoCardless to the bank to create a new mandate, and payment.
 
-As a partner of GoCardless, Seamless CMS receives a percentage of any revenue collected from payments. This arrangement does not cost client sites, or end customers any extra, and it is intended that the income derived here will make the development and maintenance of the module sustainable.
+As a partner of GoCardless, Seamless-CMS receives a percentage of any revenue collected from payments. This arrangement does not cost client sites, or end customers any extra, and it is intended that the income derived here will make the development and maintenance of the module sustainable.
 
 
 MODULE FEATURES
