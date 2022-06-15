@@ -2,15 +2,15 @@ CONTENTS
 --------
    
  * Introduction
+ * Issues
  * Requirements
  * Product payment types
  * International payments
  * Installation
  * Configuration
- * Recommended modules
- * Issues
  * FAQ
- * Maintainers
+ * Credits
+ * License
 
 
 INTRODUCTION
@@ -41,12 +41,10 @@ One-off Payments allow you, the end user, to trigger a payment against a
 debit mandate at any time with the API. This allows you to charge 
 your end customers ad-hoc amounts.
 
- * For a full description of the module, visit the project page:
-   https://drupal.org/project/uc_gc_client
+Issues
+------
 
- * To submit bug reports and feature suggestions, or to track changes:
-   https://drupal.org/project/issues/uc_gc_client
-
+Bugs and feature requests should be reported in the project's [Issue Queue](https://github.com/backdrop-contrib/uc_gc_client/issues).
 
 REQUIREMENTS
 ------------
@@ -179,17 +177,6 @@ countries. (The default payment method is the first enabled method in the list
 at admin >> store >> settings >> payment.)
 
 
-RECOMMENDED MODULES
--------------------
-
- * Date Popup (https://www.drupal.org/project/date):
-   This module ships with the Date module and when enabled it provides a
-   user friendly popup widget for date fields.
- * Fieldset Helper (https://www.drupal.org/project/fieldset_helper):
-   Provides enhanced user experience for customers and administrators
-   by remembering the state of a Drupal collapsible fieldsets.
-
-
 ISSUES
 ------
 
@@ -224,8 +211,15 @@ A: It is perfectly possible to do this and GoCardless provide very good
    threats, issues, and feature requests. So please help spread the word!
 
 
-MAINTAINERS
------------
+Credits
+-------
 
-Current maintainers:
- * Rob Squires (roblog) - https://www.drupal.org/u/roblog
+- Ported to Backdrop CMS by [Rob Squires](https://github.com/roblog).
+- Originally written for Drupal by [Rob Squires](https://github.com/roblog).
+
+
+License
+-------
+
+This project is GPL v2 software.
+See the LICENSE.txt file that ships with the module for complete text.
