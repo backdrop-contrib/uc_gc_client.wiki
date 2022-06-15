@@ -9,16 +9,21 @@ Ubercart GoCardless Client enables customers to checkout and make Instant paymen
 
 The **big** advantage with GoCardless is that it is generally [cheaper](https://gocardless.com/pricing/) than credit/debit card payment services. Fees in the UK are 1% + 20p, compared with Paypal for example which is 3.4% + a flat fee.
 
-There are two recurring payment types available with GoCardless: Subscriptions
-and One-off Payments. 
+Each product in your store is individually configured to use either Instant payments, or one of the two recurring payment types: "One-off" payments, or Subscription payments.
 
-Subscriptions are automatic recurring payment, and work well for users
-that want to take the same payment on a regular basis (for instance £5 per 
-week, or £20 on the first of each month).
+Instant payments are single payments created upon checkout by GoCardless using open banking protocol and do not require a debit mandate. Open banking does not use credit/debit cards but the experience is similar to credit card services in that the customer is required to provide their bank details, and to verify the bank account.
 
-One-off Payments allow you, the end user, to trigger a payment against a 
-debit mandate at any time with the API. This allows you to charge 
-your end customers ad-hoc amounts.
+Instant Payments are a newly introduced feature from GoCardless, and are only available with the 7.x-2.x branch of the module. Also they are currently only available to customers with British or German bank accounts.
+
+Subscription and One-off payments both require a direct debit mandate, which is created by GoCardless upon checkout.
+
+Subscriptions are recurring payments that are created automatically by GoCardless according to the rules that you set for the product. Subscriptions work well for users that want to take the same payment on a regular basis (for instance £5 per week, or £20 on the first of each month).
+
+One-off payments are created when your website instructs GoCardless to do so, and are more flexible than Subscription payments. This allows you to charge your end customers ad-hoc amounts. The module allows One-off payment products to be configured so that your website will automatically generate payments for them according to a schedule.
+
+The main disadvantage with debit payments compared with Instant payments, is that it takes several days for them to complete, following an instruction from GoCardless to the bank to create a new mandate, and payment.
+
+As a partner of GoCardless, Seamless CMS receives a percentage of any revenue collected from payments. This arrangement does not cost client sites, or end customers any extra, and it is intended that the income derived here will make the development and maintenance of the module sustainable.
 
 
 MODULE FEATURES
