@@ -143,7 +143,7 @@ https://support.gocardless.com/hc/en-gb/articles/115002833785-Collecting-from-mu
 
 Alternatively you can request GoCardless to enable FX payment for your account,
 which will enable you to collect payments in the whole range of GoCardless
-currencies if you want.
+currencies if you want. (After you have connected with GoCardless in the payment method configuration page, a message will be displayed telling you if FX payment is enabled for your account or not. For new accounts it is enabled by default.)
 
 Having done this, check "Create payments in foreign currencies" on the
 GoCardless payment method configuration page. 
