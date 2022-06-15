@@ -51,13 +51,12 @@ your end customers ad-hoc amounts.
 REQUIREMENTS
 ------------
 
- * An SSL certificate (https) is required in order to use the module.
+ * An SSL certificate (https) is required to use the module in live mode (but not in sandbox mode).
 
- * This module requires the following modules:
+ * This module requires that the following modules are also enabled:
 
-   - Ubercart Payment (https://www.drupal.org/project/ubercart)
-   - Ubercart Product Attibutes (https://www.drupal.org/project/ubercart)
-   - Date (https://www.drupal.org/project/date)
+ - Ubercart Payment (https://backdropcms.org/project/ubercart)
+ - Ubercart Product Attibutes (https://backdropcms.org/project/ubercart)
 
 
 PRODUCT PAYMENT TYPES
