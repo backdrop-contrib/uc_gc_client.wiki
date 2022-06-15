@@ -174,7 +174,7 @@ Other known issues:
    Request module, that causes authentication to fail when this module
    attempts to connect.
 
-2. This module does not work if you are developing it on localhost. In order
+2. This module does not work properly if you are developing your site on localhost. In order
    to for it to work you need a sandbox environment that is on the internet
    and has a domain name.
 
