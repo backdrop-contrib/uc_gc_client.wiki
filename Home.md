@@ -67,19 +67,18 @@ possible to create an Instant payment upon checkout, a debit mandate will be
 created instead, and the product will be paid for with a One-off payment.
 
 
-INSTALLATION
-------------
- 
- * Install as you would normally install a contributed Drupal module. Visit:
-   https://drupal.org/documentation/install/modules-themes/modules-7
-   for further information.
-
-
 DIFFERENCES FROM DRUPAL 7
 -------------------------
 
 - The module is basically the same as the Drupal 7.x.2.x version except for
   some minor code improvements.
+
+
+INSTALLATION
+------------
+ 
+ * Install this module using the official Backdrop CMS instructions at
+   https://docs.backdropcms.org/documentation/extend-with-modules.
 
 
 CONFIGURATION
